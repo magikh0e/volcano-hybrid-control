@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the Volcano Hybrid Web App ([volcano.magikh0e.pl](https://volcano.magikh0e.pl/)).
+All notable changes to the Volcano Hybrid Web App ([volcano.magikh0e.com](https://volcano.magikh0e.com/)).
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the app uses
 [Semantic Versioning](https://semver.org/): **major** for changes that break saved workflows or
@@ -8,6 +8,16 @@ how the app is used, **minor** for new features (templates, tabs, settings), **p
 and polish. The version shown in the app and on the Help page comes from `version.js`.
 
 ## [Unreleased]
+
+## [3.0.4] - 2026-11-28
+
+### Changed
+
+- Anonymous visit statistics through Cloudflare Web Analytics (page views, load times, Core Web
+  Vitals; no cookies), to catch slow or broken loads after a release. The Help page explains what
+  is collected and what never leaves the browser.
+- The footer of the app and the Help page says it's for use with a device you own, and to know
+  your local laws.
 
 ## [3.0.3] - 2026-11-18
 
@@ -345,7 +355,8 @@ and polish. The version shown in the app and on the Help page comes from `versio
 - Help page with FAQ, a boiling-point temperature guide and BLE protocol notes.
 - Installable as an offline PWA; hosted on its own subdomain.
 
-[Unreleased]: https://github.com/magikh0e/volcano-hybrid-control/compare/v3.0.3...HEAD
+[Unreleased]: https://github.com/magikh0e/volcano-hybrid-control/compare/v3.0.4...HEAD
+[3.0.4]: https://github.com/magikh0e/volcano-hybrid-control/compare/v3.0.3...v3.0.4
 [3.0.3]: https://github.com/magikh0e/volcano-hybrid-control/compare/v3.0.2...v3.0.3
 [3.0.2]: https://github.com/magikh0e/volcano-hybrid-control/compare/v3.0.1...v3.0.2
 [3.0.1]: https://github.com/magikh0e/volcano-hybrid-control/compare/v3.0.0...v3.0.1

@@ -40,7 +40,9 @@ AddCharset utf-8 .js .css .md .webmanifest
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin"
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'; object-src 'none'"
+  # static.cloudflareinsights.com / cloudflareinsights.com: Cloudflare Web Analytics (page views,
+  # load times and Core Web Vitals, no cookies), used to spot slow or broken loads
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; manifest-src 'self'; worker-src 'self'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'; object-src 'none'"
 
   # The service worker, pages and changelog always revalidate, so a release shows up at once
   <FilesMatch "\.(js|css)$">

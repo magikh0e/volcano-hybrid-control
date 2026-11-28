@@ -75,6 +75,8 @@ def main():
     csp = (h.get("Content-Security-Policy") or "") if h else ""
     check("security policy and headers", "script-src 'self'" in csp and h.get("Strict-Transport-Security")
           and h.get("X-Content-Type-Options") == "nosniff", f"CSP: {csp[:60] or 'missing'}")
+    check("security policy allows Cloudflare Web Analytics", "https://static.cloudflareinsights.com" in csp
+          and "https://cloudflareinsights.com" in csp, "beacon blocked by the CSP")
     check("canonical address is .com", '<link rel="canonical" href="https://volcano.magikh0e.com/">' in body)
     st, _, js = fetch(SITE + "/version.js")
     live = (re.search(r'VOLCANO_APP_VERSION = "([^"]+)"', js) or [None, None])[1]

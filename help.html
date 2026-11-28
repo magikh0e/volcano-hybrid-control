@@ -60,6 +60,7 @@
       <li><a href="#faq-which-browsers-and-devices-work">Which browsers and devices work?</a></li>
       <li><a href="#faq-does-it-work-over-the-internet-or-as-remote-cont">Does it work over the internet, or as remote control?</a></li>
       <li><a href="#faq-do-i-need-an-app-or-account-where-s-my-data">Do I need an app or account? Where's my data?</a></li>
+      <li><a href="#faq-does-the-site-collect-anything">Does the site collect anything?</a></li>
       <li><a href="#faq-can-i-use-this-and-home-assistant-at-the-same-ti">Can I use this and Home Assistant at the same time?</a></li>
       <li><a href="#faq-can-i-try-it-without-a-volcano">Can I try it without a Volcano?</a></li>
       <li><a href="#faq-are-there-keyboard-shortcuts">Are there keyboard shortcuts?</a></li>
@@ -107,11 +108,15 @@
   </details>
   <details id="faq-does-it-work-over-the-internet-or-as-remote-cont">
     <summary>Does it work over the internet, or as remote control?</summary>
-    <p>No &mdash; it's local only. The browser talks straight to the device over Bluetooth, so you have to be in range. Nothing is sent to any server.</p>
+    <p>No &mdash; it's local only. The browser talks straight to the device over Bluetooth, so you have to be in range. Nothing about your Volcano or your sessions is sent to any server.</p>
   </details>
   <details id="faq-do-i-need-an-app-or-account-where-s-my-data">
     <summary>Do I need an app or account? Where's my data?</summary>
     <p>No app, no account, no backend. Your presets, workflows and preferences are stored in your browser and never leave your machine. Clearing the browser's site data, or switching phones, loses them, so keep a copy: on the Workflows tab, <strong>&#10515; Backup</strong> downloads every saved workflow and your presets as one file, and <strong>&#10514; Restore</strong> brings them back (it adds the workflows, skipping any you already have, and replaces the presets).</p>
+  </details>
+  <details id="faq-does-the-site-collect-anything">
+    <summary>Does the site collect anything?</summary>
+    <p>Only anonymous visit statistics, through Cloudflare Web Analytics: which pages load, how long they take to load and draw, the browser and the country. It sets no cookies and doesn't identify you. That's what shows when a release makes the app slow or breaks it for a browser. Your workflows, history, settings and anything to do with the Volcano stay in your browser. A content blocker that stops <code>cloudflareinsights.com</code> turns it off, and the app works the same.</p>
   </details>
   <details id="faq-can-i-use-this-and-home-assistant-at-the-same-ti">
     <summary>Can I use this and Home Assistant at the same time?</summary>
@@ -324,7 +329,7 @@ heat to your target first, and give XL bags 75&ndash;100&nbsp;s.
 <p class="sub"><a href="./">&larr; back to the controller</a> &middot;
 BLE protocol reverse-engineered by
 <a href="https://github.com/SavageNL/home-assistant-volcano-hybrid" rel="noopener">SavageNL/home-assistant-volcano-hybrid</a>.
-Not affiliated with Storz &amp; Bickel. &mdash; by magikh0e &middot;
+Not affiliated with Storz &amp; Bickel. For use with a device you own. Know your local laws. &mdash; by magikh0e &middot;
 <a href="https://github.com/magikh0e/volcano-hybrid-control/blob/main/CHANGELOG.md" rel="noopener">Changelog</a> &middot;
 <a data-report-link href="https://github.com/magikh0e/volcano-hybrid-control/issues/new/choose" target="_blank" rel="noopener">Report a problem</a></p>
 <p class="sub">Free and open source. If it's handy, <a href="https://buymeacoffee.com/magikh0e" rel="noopener">buy me a coffee</a>.</p>

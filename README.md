@@ -144,8 +144,8 @@ The **workflow editor** is inspired by
 model (heat / fan / wait / LED, conditional temperature ladders, loops) is
 reimplemented here in vanilla JS.
 
-Not affiliated with, endorsed by, or supported by Storz &amp; Bickel. Use at your
-own risk.
+Not affiliated with, endorsed by, or supported by Storz &amp; Bickel. For use with a
+device you own, at your own risk. Know your local laws.
 
 ## Support
 
